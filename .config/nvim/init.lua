@@ -304,7 +304,7 @@ do
 
     stylua = {}, -- For formatting
 
-    --@type lspconfig.settings.jsonls
+    ---@type lspconfig.settings.jsonls
     jsonls = {
       filetypes = { 'json', 'jsonc', 'json5' },
       settings = {
@@ -315,7 +315,7 @@ do
       },
     },
 
-    --@type lspconfig.settings.yamlls
+    ---@type lspconfig.settings.yamlls
     yamlls = {
       schemaStore = {
         enable = false,
@@ -418,6 +418,7 @@ end
 do
   -- [[ Autocomplete Engine ]]
   vim.pack.add { { src = GH 'saghen/blink.cmp', version = vim.version.range '1.*' } }
+  ---@type blink.cmp.Config
   require('blink.cmp').setup {
     keymap = {
       preset = 'default', -- Similar to nvims integrated autocomplete
