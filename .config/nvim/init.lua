@@ -404,7 +404,7 @@ do
       rust = { 'rustfmt' },
       python = { 'black' },
       lua = { 'stylua' },
-      ['*'] = { 'codespell' }, -- natural language spelling
+      md = { 'codespell' }, -- natural language spelling
     },
   }
 
