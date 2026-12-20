@@ -3,8 +3,23 @@
 	"extends": [
 		"local>melody/renovate-config:default.json5"
 	],
+	"automerge": true,
 	"git-submodules": {
 		"enabled": true,
 		"versioning": "git",
-	}
+	},
+	"packageRules": [
+		{
+			"matchDepNames": [
+				".scripts"
+			],
+			"automerge": true,
+			"minimumReleaseAge": null,
+			"minimumReleaseAgeBehaviour": "timestamp-optional",
+			"automergeType": "branch",
+			"automergeStrategy": "rebase",
+			"internalChecksFilter": "none",
+			"ignoreTests": true
+		}
+	]
 }
