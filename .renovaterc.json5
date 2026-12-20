@@ -1,4 +1,8 @@
 {
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"extends": [
+		"local>melody/renovate-config:default.json5"
+	],
 	"git-submodules": {
 		"enabled": true,
 		"versioning": "git",
