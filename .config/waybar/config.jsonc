@@ -9,9 +9,12 @@
   "margin-right": 3,
   "margin-left": 3,
   "reload_style_on_change": true,
-
-  "modules-left": ["hyprland/workspaces"],
-  "modules-center": ["hyprland/window"],
+  "modules-left": [
+    "hyprland/workspaces"
+  ],
+  "modules-center": [
+    "hyprland/window"
+  ],
   "modules-right": [
     "custom/spueue",
     "mpris",
@@ -26,7 +29,6 @@
     "battery",
     "clock",
   ],
-
   "hyprland/workspaces": {
     "active-only": false,
     "hide-active": false,
@@ -65,19 +67,15 @@
       "class<libreoffice-base>": "",
       "class<gimp>": "",
       "class<blender>": "󰂫",
-
-
       "class<kitty> title<.*@.*:.*>": "",
       "class<kitty> title<.*: Jobs: .* of .* complete.*Load avg.*>": "",
       "class<kitty> title<nvim .*>": "",
     },
   },
-
   "hyprland/window": {
     "format": "<i>{title}</i>",
     "tooltip": false,
   },
-
   "custom/spueue": {
     /*
     Requires something along following lines in sudoers file if sudo is configured to prompt 4 password:
@@ -88,7 +86,6 @@
     "return-type": "json",
     "interval": 15
   },
-
   "mpris": {
     "format": "{status_icon}",
     "status-icons": {
@@ -97,7 +94,6 @@
       "stopped": "󰓛",
     },
   },
-
   "clock": {
     "format": "{:%H:%M}",
     "format-alt": "{:%d.%m.%Y}",
@@ -111,22 +107,54 @@
   "cpu": {
     "interval": 5,
     "format": " {icon}",
-    "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
+    "format-icons": [
+      "▁",
+      "▂",
+      "▃",
+      "▄",
+      "▅",
+      "▆",
+      "▇",
+      "█"
+    ],
   },
   "memory": {
     "interval": 5,
     "format": " {icon}",
-    "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
+    "format-icons": [
+      "▁",
+      "▂",
+      "▃",
+      "▄",
+      "▅",
+      "▆",
+      "▇",
+      "█"
+    ],
   },
   "temperature": {
     "interval": 30,
     "format": "{icon}",
-    "format-icons": ["", "", ""],
+    "format-icons": [
+      "",
+      "",
+      ""
+    ],
   },
   "backlight": {
     "format": "{icon}",
     "tooltip-format": "{percent}%",
-    "format-icons": ["", "", "", "", "", "", "", "", ""],
+    "format-icons": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
   },
   "battery": {
     "interval": 5,
@@ -145,8 +173,32 @@
     "format-charging-critical": "{capacity}% {icon}",
     "format-plugged-critical": "{capacity}% {icon} ",
     "format-icons": {
-        "default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
-        "charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"]
+      "default": [
+        "󰂎",
+        "󰁺",
+        "󰁻",
+        "󰁼",
+        "󰁽",
+        "󰁾",
+        "󰁿",
+        "󰂀",
+        "󰂁",
+        "󰂂",
+        "󰁹"
+      ],
+      "charging": [
+        "󰢟",
+        "󰢜",
+        "󰂆",
+        "󰂇",
+        "󰂈",
+        "󰢝",
+        "󰂉",
+        "󰢞",
+        "󰂊",
+        "󰂋",
+        "󰂅"
+      ]
     },
     "tooltip-format": "{capacity}%, {timeTo}, {health:.2}% health"
   },
@@ -163,46 +215,55 @@
   },
   "network": {
     "interval": 5,
-    "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+    "format-icons": [
+      "󰤯",
+      "󰤟",
+      "󰤢",
+      "󰤥",
+      "󰤨"
+    ],
     "format-wifi": "{icon}",
-    "tooltip-format-wifi": "{essid}, {ifname} via {gwaddr} ",
-    "format-ethernet": "",
-    "tooltip-format": "{ifname} via {gwaddr} ",
-    "format-linked": "",
+    "tooltip-format-wifi": "{essid}, {ifname} via {gwaddr}",
+    "format-ethernet": "󰈀",
+    "tooltip-format": "{ifname} via {gwaddr}",
+    "format-linked": "󰈁?",
     "format-disconnected": "󰤮",
   },
   "wireplumber": {
     "format": "{icon}  {format_source}",
-    "format-bluetooth": "{volume}% {icon}  {format_source}",
-    "format-bluetooth-muted": " {icon}  {format_source}",
+    "format-bluetooth": "{volume}% {icon} 󰂯 {format_source}",
+    "format-bluetooth-muted": " {icon} 󰂯 {format_source}",
     "format-muted": "  {format_source}",
     "format-source": "󰍬",
     "format-source-muted": "󰍭",
     "format-icons": {
       "headphone": "",
-      "hands-free": "",
-      "headset": "",
+      "headset": "󰋎",
       "phone": "",
       "portable": "",
       "car": "",
-      "default": ["", "", ""],
+      "default": [
+        "",
+        "",
+        ""
+      ],
     },
     "tooltip-format": "{node_name} at {volume}%",
     "max-volume": 100.0,
     "on-click": "pavucontrol",
   },
   "bluetooth": {
-	"format": " {status}",
-        "tooltip": true,
-	"format-off": "󰂲",
-	"format-disabled": "󰂲",
-	"format-on": "",
-	"format-connected": " {device_alias}",
-	"format-connected-battery": " <span size='x-small'>{device_alias} {device_battery_percentage}%</span>",
-	"tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} connected",
-	"tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connected\n\n{device_enumerate}",
-	"tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
-	"tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_address}\t{device_battery_percentage}%",
-	"on-click": "bluetoothctl power $(bluetoothctl show | grep -q 'Powered: yes' && echo off || echo on)",
-    }
+    "format": " {status}",
+    "tooltip": true,
+    "format-off": "󰂲",
+    "format-disabled": "󰂲",
+    "format-on": "",
+    "format-connected": " {device_alias}",
+    "format-connected-battery": " <span size='x-small'>{device_alias} {device_battery_percentage}%</span>",
+    "tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} connected",
+    "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connected\n\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+    "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_address}\t{device_battery_percentage}%",
+    "on-click": "bluetoothctl power $(bluetoothctl show | grep -q 'Powered: yes' && echo off || echo on)",
+  }
 }
